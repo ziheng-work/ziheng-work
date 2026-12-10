@@ -1,7 +1,7 @@
 ### 👋 你好，我是曾子恒 Ziheng
 
 Monash University · Digital Media and Communication<br>
-AI 产品 / Agent 产品<br>
+AI 运营 / AI 产品运营<br>
 普通话 · 粤语 · English
 
 <a href="https://github.com/ziheng-work"><img src="assets/header.png" alt="作品：BAI 双 Agent · 录单助手 · 兴趣雷达 · JD 匹配度分析器 · AI Skills" width="100%"></a>
@@ -44,4 +44,4 @@ Claude Code · Claude Skills · 多 Agent 编排 · 大模型 API（Claude、Dee
 
 ---
 
-**English** — Digital Media & Communication student at Monash University (class of 2027), working toward AI product roles. I find repetitive work, build small tools and agents for it with Claude Code, and measure the result, e.g. cutting ticket logging from 90 s to 10 s (−89%). Latest: a two-agent [customer-service demo](https://github.com/ziheng-work/bai-agent-demo) with review, circuit breaking and self-review. Trilingual: Mandarin, Cantonese, English.
+**English** — Digital Media & Communication student at Monash University (class of 2027), working toward AI operations and AI product operations roles. I find repetitive work, build small tools and agents for it with Claude Code, and measure the result, e.g. cutting ticket logging from 90 s to 10 s (−89%). Latest: a two-agent [customer-service demo](https://github.com/ziheng-work/bai-agent-demo) with review, circuit breaking and self-review. Trilingual: Mandarin, Cantonese, English.
