@@ -4,15 +4,17 @@ Monash University · Digital Media and Communication<br>
 AI 运营 / AI 产品运营<br>
 普通话 · 粤语 · English
 
-<a href="https://github.com/ziheng-work"><img src="assets/header.png" alt="作品：BAI 双 Agent · 录单助手 · 兴趣雷达 · JD 匹配度分析器 · AI Skills" width="100%"></a>
+<a href="https://github.com/ziheng-work"><img src="assets/header.png" alt="作品：多 Agent 总控 · BAI 双 Agent · 录单助手 · 兴趣雷达 · JD 匹配度分析器 · AI Skills" width="100%"></a>
 
 **找到每天重复的那件事，用 Claude Code 做成工具，再用数据证明它有用。**
 
 ### 🆕 最新作品
 
-<a href="https://github.com/ziheng-work/bai-agent-demo"><img src="assets/card-bai.png" alt="BAI 客服双 Agent Demo：写回复 Agent + 审核 Agent，能发的直接发，拿不准的交给人" width="100%"></a>
+<a href="https://github.com/ziheng-work/agent-hub"><img src="assets/card-agenthub.png" alt="agent-hub 多 Agent 总控：把 Claude Code、Codex、Gemini 当成工人派活，一个写一个审，关键步骤等人确认" width="100%"></a>
 
 ### 🛠 更多作品
+
+<a href="https://github.com/ziheng-work/bai-agent-demo"><img src="assets/card-bai.png" alt="BAI 客服双 Agent Demo：写回复 Agent + 审核 Agent，能发的直接发，拿不准的交给人" width="100%"></a>
 
 <table>
   <tr>
@@ -44,4 +46,4 @@ Claude Code · Claude Skills · 多 Agent 编排 · 大模型 API（Claude、Dee
 
 ---
 
-**English** — Digital Media & Communication student at Monash University (class of 2027), working toward AI operations and AI product operations roles. I find repetitive work, build small tools and agents for it with Claude Code, and measure the result, e.g. cutting ticket logging from 90 s to 10 s (−89%). Latest: a two-agent [customer-service demo](https://github.com/ziheng-work/bai-agent-demo) with review, circuit breaking and self-review. Trilingual: Mandarin, Cantonese, English.
+**English** — Digital Media & Communication student at Monash University (class of 2027), working toward AI operations and AI product operations roles. I find repetitive work, build small tools and agents for it with Claude Code, and measure the result, e.g. cutting ticket logging from 90 s to 10 s (−89%). Latest: [agent-hub](https://github.com/ziheng-work/agent-hub), a local hub that routes tasks to Claude Code, Codex and Gemini CLI workers (one writes, another reviews, human approval gates, resumable runs); before that, a two-agent [customer-service demo](https://github.com/ziheng-work/bai-agent-demo) with review, circuit breaking and self-review. Trilingual: Mandarin, Cantonese, English.
