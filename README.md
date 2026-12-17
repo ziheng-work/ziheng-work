@@ -10,9 +10,11 @@ AI 运营 / AI 产品运营<br>
 
 ### 🆕 最新作品
 
-<a href="https://github.com/ziheng-work/agent-hub"><img src="assets/card-agenthub.png" alt="agent-hub 多 Agent 总控：把 Claude Code、Codex、Gemini 当成工人派活，一个写一个审，关键步骤等人确认" width="100%"></a>
+<a href="https://github.com/ziheng-work/ai-usage-monitor"><img src="assets/card-usage-monitor.png" alt="AI 用量监控：原生 macOS 桌面小组件 + 菜单栏实时监控 Antigravity（反重力）与 Codex 配额，单次采集 5.9ms，稳态 CPU 0.0%" width="100%"></a>
 
 ### 🛠 更多作品
+
+<a href="https://github.com/ziheng-work/agent-hub"><img src="assets/card-agenthub.png" alt="agent-hub 多 Agent 总控：把 Claude Code、Codex、Gemini 当成工人派活，一个写一个审，关键步骤等人确认" width="100%"></a>
 
 <a href="https://github.com/ziheng-work/bai-agent-demo"><img src="assets/card-bai.png" alt="BAI 客服双 Agent Demo：写回复 Agent + 审核 Agent，能发的直接发，拿不准的交给人" width="100%"></a>
 
@@ -46,4 +48,4 @@ Claude Code · Claude Skills · 多 Agent 编排 · 大模型 API（Claude、Dee
 
 ---
 
-**English** — Digital Media & Communication student at Monash University (class of 2027), working toward AI operations and AI product operations roles. I find repetitive work, build small tools and agents for it with Claude Code, and measure the result, e.g. cutting ticket logging from 90 s to 10 s (−89%). Latest: [agent-hub](https://github.com/ziheng-work/agent-hub), a local hub that routes tasks to Claude Code, Codex and Gemini CLI workers (one writes, another reviews, human approval gates, resumable runs); before that, a two-agent [customer-service demo](https://github.com/ziheng-work/bai-agent-demo) with review, circuit breaking and self-review. Trilingual: Mandarin, Cantonese, English.
+**English** — Digital Media & Communication student at Monash University (class of 2027), working toward AI operations and AI product operations roles. I find repetitive work, build small tools and agents for it with Claude Code, and measure the result, e.g. cutting ticket logging from 90 s to 10 s (−89%). Latest: [ai-usage-monitor](https://github.com/ziheng-work/ai-usage-monitor), a zero-dependency native macOS desktop widget & menu bar monitor for Antigravity and Codex quotas (5.9 ms cached reads, 0.0% idle CPU); previously [agent-hub](https://github.com/ziheng-work/agent-hub), a local hub that routes tasks to Claude Code, Codex and Gemini CLI workers (one writes, another reviews, human approval gates, resumable runs); before that, a two-agent [customer-service demo](https://github.com/ziheng-work/bai-agent-demo) with review, circuit breaking and self-review. Trilingual: Mandarin, Cantonese, English.

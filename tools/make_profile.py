@@ -13,7 +13,7 @@ def header():
          text(64, 152, "兴趣雷达 · JD 匹配度分析器 · AI Skills", 34, "#fff", 800),
          text(64, 206, "找到每天重复的那件事，用 Claude Code 做成工具，再用数据证明它有用", 17, "#cbd5e1"),
          text(64, 250, "莫纳什大学 数字媒体与传播 · 2027 届 · 普通话 / 粤语 / English", 15, "#94a3b8")]
-    stats = [("−89%", "录单提效·已上线"), ("6", "开源作品"), ("3", "工作语言")]
+    stats = [("−89%", "录单提效·已上线"), ("7", "开源作品"), ("3", "工作语言")]
     for i, (big, small) in enumerate(stats):
         x = 790 + i * 132
         b += [f'<rect x="{x}" y="96" width="118" height="112" rx="14" fill="#ffffff" opacity="0.08"/>',
@@ -41,7 +41,7 @@ def featured():
 
 def agenthub():
     b = [rect(2, 2, 1196, 316, "#ffffff", TEAL, 18, 2.5),
-         badge(36, 30, "最新", TEAL, 60), text(110, 51, "agent-hub 多 Agent 总控", 26, INK, 800),
+         badge(36, 30, "多 Agent", TEAL, 88), text(138, 51, "agent-hub 多 Agent 总控", 26, INK, 800),
          text(36, 96, "把 Claude Code、Codex、Gemini 三个命令行 Agent 当成“工人”来派活：一个写、另一个审", 17, INK),
          text(36, 126, "Python + PyYAML · 离线 mock 演示 · 29 项测试通过 · 可在飞书 / Slack 里 @ 工人派活", 14, MUTED)]
     steps = [("任务", "#f8fafc", LINE, INK), ("写的工人", "#eff6ff", BLUE, BLUE), ("审的工人", "#f5f3ff", PURPLE, PURPLE)]
@@ -56,6 +56,25 @@ def agenthub():
         b.append(text(940, 170 + i * 28, "· " + f, 14, INK))
     b.append(text(36, 284, "查看项目 →", 15, TEAL, 700))
     save("card-agenthub", svg(1200, 320, b, bg="#ffffff"))
+
+def usage_monitor():
+    SKY = "#0284c7"
+    b = [rect(2, 2, 1196, 316, "#ffffff", SKY, 18, 2.5),
+         badge(36, 30, "最新", SKY, 60), text(110, 51, "AI 用量监控 · macOS 桌面小组件", 26, INK, 800),
+         text(36, 96, "贴在 Mac 桌面壁纸层的原生监控卡片：实时显示 Antigravity（反重力）与 Codex 剩余配额与重置倒计时", 17, INK),
+         text(36, 126, "Objective-C + AppKit 原生零依赖 · 纯本地只读 0 网络请求 · 单次采集 5.9ms（提速 15×）· 稳态 CPU 0.0%", 14, MUTED)]
+    steps = [("本地只读日志", "#f8fafc", LINE, INK), ("mtime 增量缓存", "#eff6ff", SKY, SKY), ("桌面层小组件", "#f0fdf4", GREEN, GREEN)]
+    for i, (s, fill, stroke, col) in enumerate(steps):
+        x = 36 + i * 220
+        b += [rect(x, 160, 180, 64, fill, stroke, 12, 2), text(x + 90, 198, s, 17, col, 700, "middle")]
+        b.append(arrow(x + 184, 192, x + 214, 192))
+    b += [rect(696, 150, 200, 38, "#eff6ff", SKY, 10, 2), text(796, 175, "桌面毛玻璃卡片", 16, SKY, 700, "middle"),
+          rect(696, 198, 200, 38, "#f0fdf4", GREEN, 10, 2), text(796, 223, "菜单栏 AG · CX", 16, GREEN, 700, "middle")]
+    feats = ["3 秒实时同步，不挡任何窗口", "自由拖拽记忆位置 + 紧凑模式", "5h / 7天窗口过期自动重置", "一键编译安装 + 开机自启"]
+    for i, f in enumerate(feats):
+        b.append(text(940, 170 + i * 28, "· " + f, 14, INK))
+    b.append(text(36, 284, "查看项目 →", 15, SKY, 700))
+    save("card-usage-monitor", svg(1200, 320, b, bg="#ffffff"))
 
 def card(name, slug, problem, result, big, tags, color, status=None):
     b = [rect(2, 2, 596, 296, "#ffffff", LINE, 18, 2),
@@ -93,7 +112,7 @@ def method():
             b.append(arrow(x + 362, 155, x + 388, 155))
     save("method", svg(1200, 260, b))
 
-header(); agenthub(); featured(); method()
+header(); usage_monitor(); agenthub(); featured(); method()
 card("录单助手", "card-ludan", "社媒支持团队每天在多个表格和系统间手动录单", "每单 90 秒 → 10 秒，已实际上线", "−89%", "飞书多维表格 · 大模型 API · PRD + 原型", GREEN, "已上线")
 card("兴趣雷达", "card-radar", "想追的新书、新片、新游戏和打折散在各个平台", ("每天自动筛选 + 写推荐理由", "从豆瓣口味出发，误判写进测试"), None, "GitHub Actions · Pages · LLM", PURPLE, "在线可用")
 card("JD 匹配度分析器", "card-jd", "每天看几十个 JD，逐个对照简历太耗时", ("30 秒出匹配度、缺口和话术", "37 个技能、140 种同义写法"), None, "HTML / JavaScript · GitHub Pages", AMBER, "在线可用")
